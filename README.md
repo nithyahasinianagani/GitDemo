@@ -1,2 +1,6 @@
-# GitDemo
-This is demo of learning Git
+pwd
+cd ..
+mkdir studentrecords
+mkdir CSEstudents
+touch systemlogs.txt
+chmod 744
